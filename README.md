@@ -28,6 +28,19 @@ The JSON report omits filenames, original identifiers and dialogue. It includes 
 
 To prepare a practice cut, select a role in [CueHarbor](https://github.com/DamienHarry/cueharbor), then export both SRT and the padded `in_ms,out_ms` CSV. A 500–3,000 ms cue in a 200–3,200 ms clip becomes 300–2,800 ms. Cut the actual recording using the same keep ranges.
 
+## Make a one-second subtitle review cut
+
+In the [Bilingual Subtitle Weaver](https://damienharry.github.io/bilingual-subtitle-weaver/) lake demo, keep the offset at `-450 ms` and turn snapping off. Download the complete SRT. Select **Under 300 ms** and 250 ms of padding per side, then download **Review clips · CSV**. The two windows are `4350–4880` and `7800–8350` ms.
+
+```sh
+python conform.py bilingual.srt review-clips.csv --format audit
+python conform.py bilingual.srt review-clips.csv -o review.srt
+```
+
+The edit covers 1,080 ms and produces four cues. Cue 3 appears in both windows. The two flash intervals move to 250–280 ms and 780–830 ms. This operation changes the subtitles only. Apply the identical keep list to the recording in your editor.
+
+在双语字幕工具的湖边示例中，保留提前 450 毫秒的设置并关掉吸附。下载完整 SRT，筛选「短于 300 ms」，两端各留 250 毫秒，下载复核片段 CSV。上面的命令会把两处闪现重排到 1.080 秒的复核时间轴中，并为同样剪辑的画面生成字幕。
+
 ## Limits
 
 Each input is limited to 8 MiB, with up to 20,000 numbered cues and 10,000 keep ranges. Up to 100,000 output cues and 32 MiB of retained dialogue are allowed. Missing blank lines between cues, malformed CSV rows, duplicate headers and invalid ranges produce errors. The interval sweep visits overlapping cue and range pairs, with original cue order breaking exact ties. Tests compare it with a direct reference on 500 timelines.
