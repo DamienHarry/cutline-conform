@@ -19,5 +19,6 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7
         with:
           python-version: '3.12'
-      - run: python -B -m unittest test_conform.py
+      - run: python -B -m unittest test_conform.py test_timeline.py
       - run: python -B conform.py example.srt keep.csv --format audit
+      - run: python -B timeline.py examples/two-cameras.otio --source 1 --captions example.srt --format audit

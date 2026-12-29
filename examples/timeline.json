@@ -1,0 +1,136 @@
+{
+  "format": "cutline-otio/1",
+  "unit": "ms",
+  "track": 1,
+  "source": 1,
+  "duration": 10000,
+  "selected_clips": 4,
+  "input_cues": 3,
+  "output_cues": 4,
+  "unseen_cues": 0,
+  "clipped_outputs": 4,
+  "submillisecond_omissions": 0,
+  "parts": [
+    {
+      "item": 1,
+      "kind": "gap",
+      "source": null,
+      "range": [
+        0,
+        500
+      ]
+    },
+    {
+      "item": 2,
+      "kind": "clip",
+      "source": 1,
+      "range": [
+        500,
+        3000
+      ]
+    },
+    {
+      "item": 3,
+      "kind": "clip",
+      "source": 2,
+      "range": [
+        3000,
+        4500
+      ]
+    },
+    {
+      "item": 4,
+      "kind": "clip",
+      "source": 1,
+      "range": [
+        4500,
+        6500
+      ]
+    },
+    {
+      "item": 5,
+      "kind": "clip",
+      "source": 1,
+      "range": [
+        6500,
+        7500
+      ]
+    },
+    {
+      "item": 6,
+      "kind": "gap",
+      "source": null,
+      "range": [
+        7500,
+        8000
+      ]
+    },
+    {
+      "item": 7,
+      "kind": "clip",
+      "source": 1,
+      "range": [
+        8000,
+        10000
+      ]
+    }
+  ],
+  "rows": [
+    {
+      "output_cue": 1,
+      "source_cue": 2,
+      "item": 2,
+      "before": [
+        3000,
+        6000
+      ],
+      "after": [
+        500,
+        3000
+      ],
+      "clipped": true
+    },
+    {
+      "output_cue": 2,
+      "source_cue": 1,
+      "item": 4,
+      "before": [
+        500,
+        2500
+      ],
+      "after": [
+        5000,
+        6500
+      ],
+      "clipped": true
+    },
+    {
+      "output_cue": 3,
+      "source_cue": 2,
+      "item": 5,
+      "before": [
+        3000,
+        6000
+      ],
+      "after": [
+        6500,
+        7500
+      ],
+      "clipped": true
+    },
+    {
+      "output_cue": 4,
+      "source_cue": 3,
+      "item": 7,
+      "before": [
+        6500,
+        8500
+      ],
+      "after": [
+        8000,
+        9500
+      ],
+      "clipped": true
+    }
+  ]
+}
